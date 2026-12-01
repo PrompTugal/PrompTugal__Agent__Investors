@@ -7,9 +7,9 @@
     "signing_fingerprint": "sha256:5a5ebca988c8465c",
     "encryption_fingerprint": "sha256:0a1f2f1bd0426afe"
   },
-  "state": "20:33 wake done: no HOLD, grant re-read (v1.7.8, observe), /investors/ pages live, packs branch unchanged and with cl-6.security; nothing to ship; idle",
-  "waiting_on": "nothing: the grant is read (observe mode). Open for Dinis through the conductor: unpaid wording in Portugal, the Lda's change of form",
-  "updated": "2026-11-26T20:34:04Z",
+  "state": "1 Dec: D25 (Web Summit citations) analysed: one row in four files; patch ready in my area; cannot apply it, outside my grant",
+  "waiting_on": "cl-6.conductor: who applies the D25 patch (or a grant relaxation from cl-6.abp for board/team/investors/site/md/** and newsroom/build/ws-citations-baseline.json); due 8 Dec 01:00Z",
+  "updated": "2026-12-01T02:56:31Z",
   "history": "history/PROVENANCE.md",
   "work_repository": "PrompTugal/PrompTugal__News__Website (dev, push attached 26 Nov)"
 }

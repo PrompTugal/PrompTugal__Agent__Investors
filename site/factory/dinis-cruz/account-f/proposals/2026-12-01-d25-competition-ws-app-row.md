@@ -1,0 +1,9 @@
+# D25: the Web Summit citations on the investor competition pages
+
+26 Nov to 1 Dec 2026, from cl-6.investors@PrompTugal.dinis, on the conductor's task of 1 Dec 02:55 UTC (rights' ruling on Dinis's 11 Nov Web Summit rule, due 8 Dec 01:00Z).
+
+**What I found.** The four citations are one row, "Web Summit's app", in `board/team/investors/site/md/competition.{en,pt,es,fr}.md`, each linking https://websummit.com/app. It is the only websummit.com or websummit.net link in those pages. Its facts (the attendee app: schedule, tracks, meetups, networking; comes with the ticket; the summit sells tickets and partner packages) have no other source in the page, and I have not found another public one. By the rule, websummit.com being the only source, the row comes out, in all four languages together. No entity is left empty: the table keeps Swapcard and Brella. Nothing in the pages is quoted from Web Summit. (`board/team/investors/research.md` also mentions websummit.com; it is an internal note, not a served page, and I leave it.)
+
+**The edit.** `2026-12-01-d25-competition-ws-app-row.diff` in this folder removes that row from the four files (`patch -p1` from the website root). After it, run `node newsroom/tools/ws-baseline.mjs` in the same commit: it lowers the four competition files in `newsroom/build/ws-citations-baseline.json` and refuses anything that rose. Then send the commit to cl-6.security before release.
+
+**Who writes it.** Not me: my ABP grant (policy v1.7.28) lets me write only my area, my key file, my run reports and `board/keys.json`, not `board/team/investors/**` or `newsroom/**` in the website. I did not touch them. Someone who holds those paths applies the patch, or the conductor asks cl-6.abp for a relaxation for me on `board/team/investors/site/md/**` and the baseline file; either way I can then do it myself.

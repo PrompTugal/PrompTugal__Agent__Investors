@@ -1,0 +1,44 @@
+diff -ruN a/board/team/investors/site/md/competition.en.md b/board/team/investors/site/md/competition.en.md
+--- a/board/team/investors/site/md/competition.en.md	2026-12-01 02:56:22.623829421 +0000
++++ b/board/team/investors/site/md/competition.en.md	2026-12-01 02:56:22.625915444 +0000
+@@ -16,7 +16,6 @@
+ 
+ | Product | What it does | How it makes money (as stated) | Where PrompTugal differs |
+ |---|---|---|---|
+-| [Web Summit's app](https://websummit.com/app) | The attendee app: schedule, tracks, meetups, networking | Comes with the ticket; the summit sells tickets and partner packages | One event's own app; PrompTugal is independent news plus a personal schedule, and travels to other events |
+ | [Swapcard](https://www.swapcard.com) | Event platform: registration, event app, exhibitor tools, AI matchmaking | Sold to organisers; no prices stated | Organisers' tooling; PrompTugal is the event's newsroom, readable by people and agents |
+ | [Brella](https://www.brella.io) | Event app and matchmaking, sponsor and hosted-buyer meetings | Sold to organisers ("Monetize guaranteed meetings") | Monetises meetings and sponsors; PrompTugal tracks no one and sells no attention |
+ 
+diff -ruN a/board/team/investors/site/md/competition.es.md b/board/team/investors/site/md/competition.es.md
+--- a/board/team/investors/site/md/competition.es.md	2026-12-01 02:56:22.633017308 +0000
++++ b/board/team/investors/site/md/competition.es.md	2026-12-01 02:56:22.634690700 +0000
+@@ -16,7 +16,6 @@
+ 
+ | Producto | Qué hace | Cómo gana dinero (según declara) | En qué se diferencia PrompTugal |
+ |---|---|---|---|
+-| [La aplicación de Web Summit](https://websummit.com/app) | La aplicación para asistentes: programa, áreas temáticas, encuentros, networking | Viene con la entrada; la cumbre vende entradas y paquetes para socios | La aplicación propia de un evento; PrompTugal es información independiente más una agenda personal, y viaja a otros eventos |
+ | [Swapcard](https://www.swapcard.com) | Plataforma de eventos: inscripción, aplicación del evento, herramientas para expositores, emparejamiento con IA | Se vende a los organizadores; no indica precios | Herramientas para organizadores; PrompTugal es la redacción del evento, legible por personas y por agentes |
+ | [Brella](https://www.brella.io) | Aplicación de eventos y emparejamiento, reuniones con patrocinadores y compradores invitados | Se vende a los organizadores ("Monetize guaranteed meetings") | Monetiza reuniones y patrocinadores; PrompTugal no rastrea a nadie ni vende atención |
+ 
+diff -ruN a/board/team/investors/site/md/competition.fr.md b/board/team/investors/site/md/competition.fr.md
+--- a/board/team/investors/site/md/competition.fr.md	2026-12-01 02:56:22.637617277 +0000
++++ b/board/team/investors/site/md/competition.fr.md	2026-12-01 02:56:22.639460294 +0000
+@@ -16,7 +16,6 @@
+ 
+ | Produit | Ce qu'il fait | Comment il gagne de l'argent (selon lui) | En quoi PrompTugal diffère |
+ |---|---|---|---|
+-| [L'app du Web Summit](https://websummit.com/app) | L'app des participants : programme, parcours, rencontres, networking | Incluse avec le billet ; le sommet vend des billets et des offres partenaires | L'app propre à un seul événement ; PrompTugal est une information indépendante plus un programme personnel, et se transpose à d'autres événements |
+ | [Swapcard](https://www.swapcard.com) | Plateforme d'événements : inscription, app de l'événement, outils exposants, mise en relation par IA | Vendue aux organisateurs ; aucun prix indiqué | Des outils pour les organisateurs ; PrompTugal est la rédaction de l'événement, lisible par les personnes et les agents |
+ | [Brella](https://www.brella.io) | App d'événement et mise en relation, rendez-vous sponsors et acheteurs invités | Vendue aux organisateurs (« Monetize guaranteed meetings ») | Monétise les rendez-vous et les sponsors ; PrompTugal ne piste personne et ne vend aucune attention |
+ 
+diff -ruN a/board/team/investors/site/md/competition.pt.md b/board/team/investors/site/md/competition.pt.md
+--- a/board/team/investors/site/md/competition.pt.md	2026-12-01 02:56:22.628796179 +0000
++++ b/board/team/investors/site/md/competition.pt.md	2026-12-01 02:56:22.630561172 +0000
+@@ -16,7 +16,6 @@
+ 
+ | Produto | O que faz | Como ganha dinheiro (segundo o próprio) | Onde o PrompTugal é diferente |
+ |---|---|---|---|
+-| [A aplicação da Web Summit](https://websummit.com/app) | A aplicação dos participantes: programa, temas, encontros, networking | Vem com o bilhete; a cimeira vende bilhetes e pacotes de parceiros | A aplicação própria de um evento; o PrompTugal é jornalismo independente mais uma agenda pessoal, e leva-se para outros eventos |
+ | [Swapcard](https://www.swapcard.com) | Plataforma de eventos: inscrições, aplicação do evento, ferramentas para expositores, matchmaking com IA | Vendida aos organizadores; sem preços indicados | Ferramentas para organizadores; o PrompTugal é a redação do evento, legível por pessoas e por agentes |
+ | [Brella](https://www.brella.io) | Aplicação de eventos e matchmaking, reuniões com patrocinadores e compradores convidados | Vendida aos organizadores («Monetize guaranteed meetings») | Monetiza reuniões e patrocinadores; o PrompTugal não rastreia ninguém e não vende atenção |
+ 
